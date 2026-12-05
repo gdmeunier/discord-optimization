@@ -4,7 +4,7 @@ Optimize Discord's Web client on low-end devices by blocking all unnecessary API
 
 This repository currently covers **Chromium**-based Web browsers only (*Chrome*, *Chromium*, *Supermium*, *Brave Browser* [...]), because I don't use Firefox-based ones so I can't test on them.
 
-However the CSS rules and URL patterns should be able to be used in a Firefox-based Web browser too, as long as you find suitable alternative extensions for Firefix-based browsers.
+However the CSS rules and URL patterns should be able to be used in a Firefox-based Web browser too, as long as you find suitable alternative extensions for Firefox-based browsers.
 
 ## Required Chrome extensions
 
